@@ -1,0 +1,331 @@
+[
+  {
+    "category": "boards",
+    "categoryLabel": "Boards & chips",
+    "name": "pcb",
+    "title": "Circuit board with a UART header",
+    "svg": "svg/boards/pcb.svg"
+  },
+  {
+    "category": "boards",
+    "categoryLabel": "Boards & chips",
+    "name": "pcb-hacked",
+    "title": "Compromised circuit board (dark / alert variant)",
+    "svg": "svg/boards/pcb-hacked.svg"
+  },
+  {
+    "category": "boards",
+    "categoryLabel": "Boards & chips",
+    "name": "mcu",
+    "title": "Microcontroller (QFP)",
+    "svg": "svg/boards/mcu.svg"
+  },
+  {
+    "category": "boards",
+    "categoryLabel": "Boards & chips",
+    "name": "soc",
+    "title": "Application SoC (BGA) with a metal lid",
+    "svg": "svg/boards/soc.svg"
+  },
+  {
+    "category": "boards",
+    "categoryLabel": "Boards & chips",
+    "name": "spi-flash",
+    "title": "SPI flash chip (SOIC-8) with a test clip",
+    "svg": "svg/boards/spi-flash.svg"
+  },
+  {
+    "category": "boards",
+    "categoryLabel": "Boards & chips",
+    "name": "i2c-eeprom",
+    "title": "I2C EEPROM (DIP-8) on a breakout board",
+    "svg": "svg/boards/i2c-eeprom.svg"
+  },
+  {
+    "category": "boards",
+    "categoryLabel": "Boards & chips",
+    "name": "emmc",
+    "title": "eMMC lifted for a chip-off read",
+    "svg": "svg/boards/emmc.svg"
+  },
+  {
+    "category": "boards",
+    "categoryLabel": "Boards & chips",
+    "name": "fpga",
+    "title": "FPGA with a grid of logic blocks",
+    "svg": "svg/boards/fpga.svg"
+  },
+  {
+    "category": "boards",
+    "categoryLabel": "Boards & chips",
+    "name": "secure-element",
+    "title": "TPM / secure element",
+    "svg": "svg/boards/secure-element.svg"
+  },
+  {
+    "category": "tools",
+    "categoryLabel": "Interfaces & tools",
+    "name": "uart-adapter",
+    "title": "USB-UART adapter with probe wires",
+    "svg": "svg/tools/uart-adapter.svg"
+  },
+  {
+    "category": "tools",
+    "categoryLabel": "Interfaces & tools",
+    "name": "jtag-debugger",
+    "title": "JTAG / SWD debugger with a ribbon cable",
+    "svg": "svg/tools/jtag-debugger.svg"
+  },
+  {
+    "category": "tools",
+    "categoryLabel": "Interfaces & tools",
+    "name": "logic-analyzer",
+    "title": "Logic analyzer with a waveform",
+    "svg": "svg/tools/logic-analyzer.svg"
+  },
+  {
+    "category": "tools",
+    "categoryLabel": "Interfaces & tools",
+    "name": "oscilloscope",
+    "title": "Oscilloscope with a probe",
+    "svg": "svg/tools/oscilloscope.svg"
+  },
+  {
+    "category": "tools",
+    "categoryLabel": "Interfaces & tools",
+    "name": "multimeter",
+    "title": "Multimeter with test leads",
+    "svg": "svg/tools/multimeter.svg"
+  },
+  {
+    "category": "tools",
+    "categoryLabel": "Interfaces & tools",
+    "name": "soldering-iron",
+    "title": "Soldering iron on its stand",
+    "svg": "svg/tools/soldering-iron.svg"
+  },
+  {
+    "category": "tools",
+    "categoryLabel": "Interfaces & tools",
+    "name": "hook-clips",
+    "title": "Test hook clips on chip legs",
+    "svg": "svg/tools/hook-clips.svg"
+  },
+  {
+    "category": "tools",
+    "categoryLabel": "Interfaces & tools",
+    "name": "jumper-wires",
+    "title": "Breadboard with jumper wires",
+    "svg": "svg/tools/jumper-wires.svg"
+  },
+  {
+    "category": "tools",
+    "categoryLabel": "Interfaces & tools",
+    "name": "usb-cable",
+    "title": "USB cable (USB-C and USB-A plugs)",
+    "svg": "svg/tools/usb-cable.svg"
+  },
+  {
+    "category": "tools",
+    "categoryLabel": "Interfaces & tools",
+    "name": "glitcher",
+    "title": "Voltage-glitch / fault-injection board",
+    "svg": "svg/tools/glitcher.svg"
+  },
+  {
+    "category": "tools",
+    "categoryLabel": "Interfaces & tools",
+    "name": "laptop",
+    "title": "Laptop showing a waveform",
+    "svg": "svg/tools/laptop.svg"
+  },
+  {
+    "category": "devices",
+    "categoryLabel": "Devices",
+    "name": "router",
+    "title": "Router / IoT gateway",
+    "svg": "svg/devices/router.svg"
+  },
+  {
+    "category": "devices",
+    "categoryLabel": "Devices",
+    "name": "ip-camera",
+    "title": "IP camera",
+    "svg": "svg/devices/ip-camera.svg"
+  },
+  {
+    "category": "devices",
+    "categoryLabel": "Devices",
+    "name": "smart-speaker",
+    "title": "Smart speaker",
+    "svg": "svg/devices/smart-speaker.svg"
+  },
+  {
+    "category": "devices",
+    "categoryLabel": "Devices",
+    "name": "smart-lock",
+    "title": "Smart lock with keypad",
+    "svg": "svg/devices/smart-lock.svg"
+  },
+  {
+    "category": "devices",
+    "categoryLabel": "Devices",
+    "name": "ev-charger",
+    "title": "EV charger",
+    "svg": "svg/devices/ev-charger.svg"
+  },
+  {
+    "category": "devices",
+    "categoryLabel": "Devices",
+    "name": "drone",
+    "title": "Drone",
+    "svg": "svg/devices/drone.svg"
+  },
+  {
+    "category": "devices",
+    "categoryLabel": "Devices",
+    "name": "robot-arm",
+    "title": "Robot arm",
+    "svg": "svg/devices/robot-arm.svg"
+  },
+  {
+    "category": "devices",
+    "categoryLabel": "Devices",
+    "name": "car-ecu",
+    "title": "Car ECU",
+    "svg": "svg/devices/car-ecu.svg"
+  },
+  {
+    "category": "devices",
+    "categoryLabel": "Devices",
+    "name": "medical-device",
+    "title": "Patient monitor (medical device)",
+    "svg": "svg/devices/medical-device.svg"
+  },
+  {
+    "category": "devices",
+    "categoryLabel": "Devices",
+    "name": "smartphone",
+    "title": "Smartphone",
+    "svg": "svg/devices/smartphone.svg"
+  },
+  {
+    "category": "devices",
+    "categoryLabel": "Devices",
+    "name": "wearable",
+    "title": "Smartwatch / wearable",
+    "svg": "svg/devices/wearable.svg"
+  },
+  {
+    "category": "infra",
+    "categoryLabel": "Infra & AI",
+    "name": "server",
+    "title": "Server rack",
+    "svg": "svg/infra/server.svg"
+  },
+  {
+    "category": "infra",
+    "categoryLabel": "Infra & AI",
+    "name": "gpu-card",
+    "title": "GPU / compute card",
+    "svg": "svg/infra/gpu-card.svg"
+  },
+  {
+    "category": "infra",
+    "categoryLabel": "Infra & AI",
+    "name": "ai-accelerator",
+    "title": "AI accelerator chip with HBM stacks",
+    "svg": "svg/infra/ai-accelerator.svg"
+  },
+  {
+    "category": "infra",
+    "categoryLabel": "Infra & AI",
+    "name": "cloud",
+    "title": "Cloud with connected devices",
+    "svg": "svg/infra/cloud.svg"
+  },
+  {
+    "category": "security",
+    "categoryLabel": "Security concepts",
+    "name": "shield-lock",
+    "title": "Shield with a padlock",
+    "svg": "svg/security/shield-lock.svg"
+  },
+  {
+    "category": "security",
+    "categoryLabel": "Security concepts",
+    "name": "padlock-key",
+    "title": "Padlock and key",
+    "svg": "svg/security/padlock-key.svg"
+  },
+  {
+    "category": "security",
+    "categoryLabel": "Security concepts",
+    "name": "bug",
+    "title": "Bug",
+    "svg": "svg/security/bug.svg"
+  },
+  {
+    "category": "security",
+    "categoryLabel": "Security concepts",
+    "name": "scan",
+    "title": "Magnifier scanning a chip",
+    "svg": "svg/security/scan.svg"
+  },
+  {
+    "category": "security",
+    "categoryLabel": "Security concepts",
+    "name": "firmware-file",
+    "title": "Firmware image file",
+    "svg": "svg/security/firmware-file.svg"
+  },
+  {
+    "category": "security",
+    "categoryLabel": "Security concepts",
+    "name": "flash-bin",
+    "title": "Firmware dump file (flash.bin)",
+    "svg": "svg/security/flash-bin.svg"
+  },
+  {
+    "category": "security",
+    "categoryLabel": "Security concepts",
+    "name": "warning",
+    "title": "Warning sign",
+    "svg": "svg/security/warning.svg"
+  },
+  {
+    "category": "security",
+    "categoryLabel": "Security concepts",
+    "name": "certificate",
+    "title": "Certificate / compliance document",
+    "svg": "svg/security/certificate.svg"
+  },
+  {
+    "category": "scenes",
+    "categoryLabel": "Scenes",
+    "name": "hero-uart-debug",
+    "title": "A circuit board wired through a UART adapter to a laptop",
+    "svg": "svg/scenes/hero-uart-debug.svg"
+  },
+  {
+    "category": "scenes",
+    "categoryLabel": "Scenes",
+    "name": "hero-firmware-analysis",
+    "title": "Dumping a SPI flash and finding a bug in the firmware",
+    "svg": "svg/scenes/hero-firmware-analysis.svg"
+  },
+  {
+    "category": "scenes",
+    "categoryLabel": "Scenes",
+    "name": "hero-ai-device-test",
+    "title": "Fault injection and probing on an AI accelerator board",
+    "svg": "svg/scenes/hero-ai-device-test.svg"
+  },
+  {
+    "category": "scenes",
+    "categoryLabel": "Scenes",
+    "name": "hero-iot-to-cloud",
+    "title": "IoT devices, router, cloud and server under a shield",
+    "svg": "svg/scenes/hero-iot-to-cloud.svg"
+  }
+]

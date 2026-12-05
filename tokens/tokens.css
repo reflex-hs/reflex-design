@@ -1,0 +1,80 @@
+/* Reflex Design tokens. Generated from tokens/palette.json by scripts/tokens_css.py. */
+/* Artwork and tokens: CC BY 4.0, Reflex Hardware Security. */
+:root {
+  /* brand colors */
+  --rx-primary: #6d58f0;
+  --rx-violet: #8b77ff;
+  --rx-red: #ff4d6d;
+  --rx-green: #2ee6a8;
+  --rx-white: #ffffff;
+  --rx-metal: #c9c1ee;
+  --rx-night: #1a1538;
+  /* UI colors (as used on reflex-hs.jp) */
+  --rx-ui-ink: #17172b;
+  --rx-ui-text: #2c2c3f;
+  --rx-ui-muted: #6b6b80;
+  --rx-ui-line: #e6e4f0;
+  --rx-ui-accent: #5b4ddb;
+  --rx-ui-accent-soft: #ece9ff;
+  --rx-ui-lavender: #b8b0ff;
+  --rx-ui-bg: #ffffff;
+  --rx-ui-bg-soft: #f8f7fd;
+  --rx-ui-bg-dark: #14112b;
+  /* isometric tones: top / left-front / right-front faces */
+  --rx-tone-white-top: #ffffff;
+  --rx-tone-white-left: #ece8fb;
+  --rx-tone-white-right: #dcd5f7;
+  --rx-tone-lav-top: #e3ddfd;
+  --rx-tone-lav-left: #cbc1f8;
+  --rx-tone-lav-right: #b3a6f2;
+  --rx-tone-deep-top: #b7aaf6;
+  --rx-tone-deep-left: #9d8ef0;
+  --rx-tone-deep-right: #8574e6;
+  --rx-tone-purple-top: #8b77ff;
+  --rx-tone-purple-left: #7461f0;
+  --rx-tone-purple-right: #5d4ad8;
+  --rx-tone-ink-top: #4f3fc9;
+  --rx-tone-ink-left: #4033ad;
+  --rx-tone-ink-right: #342992;
+  --rx-tone-metal-top: #f3f0ff;
+  --rx-tone-metal-left: #d9d3f4;
+  --rx-tone-metal-right: #c3bbea;
+  --rx-tone-green-top: #7ff2c9;
+  --rx-tone-green-left: #2ee6a8;
+  --rx-tone-green-right: #1fc48e;
+  --rx-tone-red-top: #ff8aa0;
+  --rx-tone-red-left: #ff4d6d;
+  --rx-tone-red-right: #e23a5c;
+  --rx-tone-night-top: #3b3175;
+  --rx-tone-night-left: #2c255b;
+  --rx-tone-night-right: #221c48;
+  /* gradients (top-left -> bottom-right) */
+  --rx-grad-top: linear-gradient(135deg, #ffffff, #efecff);
+  --rx-grad-lav: linear-gradient(135deg, #efebff, #c7bcf8);
+  --rx-grad-board: linear-gradient(135deg, #ece7ff, #cfc5fa);
+  --rx-grad-deep: linear-gradient(135deg, #a796ff, #7a66f2);
+  --rx-grad-purple: linear-gradient(135deg, #9b86ff, #6d58f0);
+  --rx-grad-chip: linear-gradient(135deg, #5d4ad8, #4433b8);
+  --rx-grad-screen: linear-gradient(135deg, #f6f3ff, #d8d0fb);
+  --rx-grad-shield: linear-gradient(135deg, #a796ff, #5d4ad8);
+  --rx-grad-night: linear-gradient(135deg, #4a3f93, #2a2358);
+  --rx-grad-alert: linear-gradient(135deg, #ff8aa0, #e23a5c);
+  --rx-grad-dark: linear-gradient(135deg, #2f2763, #1d1842);
+  /* typography */
+  --rx-font-sans: "Noto Sans JP", system-ui, sans-serif;
+  --rx-font-mono: "JetBrains Mono", ui-monospace, Menlo, Consolas, monospace;
+  /* layout */
+  --rx-radius: 18px;
+  --rx-radius-sm: 14px;
+  --rx-space: 8px;
+}
+
+/* Dark surfaces: the artwork keeps its colors; only the page around it changes. */
+[data-theme="dark"] {
+  --rx-ui-bg: #14112b;
+  --rx-ui-bg-soft: #1f1a3d;
+  --rx-ui-text: #e9e5ff;
+  --rx-ui-ink: #ffffff;
+  --rx-ui-muted: #a59fc9;
+  --rx-ui-line: #2e2858;
+}
